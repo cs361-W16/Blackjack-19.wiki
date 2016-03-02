@@ -1,5 +1,13 @@
 # Welcome to the Blackjack-19 wiki!
 ## User Stories
+
+To do:
+- [ ] Set up TravisCI
+- [ ] TravisCI badge
+- [ ] User stores (see below)
+- [ ] Paper prototype (see below)
+- [ ] UML diagram (see below)
+
 **Isaac**
 - [ ] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Isaac).
 - [ ] Implemented 
