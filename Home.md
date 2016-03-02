@@ -1,22 +1,25 @@
 # Welcome to the Blackjack-19 wiki!
 ## User Stories
-Isaac
+**Isaac**
 - [ ] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Isaac).
 - [ ] Implemented 
  
-Aileen
+**Aileen**
 - [ ] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Aileen).
 - [ ] Implemented 
 
-Lee
+**Lee**
 - [ ] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Lee).
 - [ ] Implemented
 
-Kanna
+**Kanna**
 - [ ] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Kanna).
 - [ ] Implemented
 
 ## Paper Prototype
+
 Located [here](https://github.com).
+
 ## UML Diagrams
+
 Located [here](https://github.com).
