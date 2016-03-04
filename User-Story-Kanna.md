@@ -1,6 +1,9 @@
 ## Card
-As a user, I want to be able to make a million dollars playing online blackjack so I can buy a boat.
+As a user, I want to be able to start the game again, because I am going to inevitably loose.
+
 ## Conversation
-This user story is easy; all Kanna has to do is make several two million dollars, give one million to our TA, one million to Hilton, and we will get an A.
+I will meet with the client, discuss features the would like to add to the button such as restart, clear the board (with or without cards) and if they would remember old games. Clients often will make last minute changes.
+
+
 ## Confirmation
-When we get an A, this user story will be complete.
+If the button brings up a new board complete with new cards and no memory of previous cards/score, then we have met the client's goals.
