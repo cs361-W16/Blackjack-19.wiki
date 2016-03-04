@@ -2,7 +2,7 @@
 ## User Stories
 
 To do:
-- [ ] Set up TravisCI
+- [x] Set up TravisCI
 - [ ] TravisCI badge
 - [ ] User stores (see below)
 - [ ] Paper prototype (see below)
