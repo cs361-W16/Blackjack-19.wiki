@@ -3,7 +3,7 @@
 
 To do:
 - [x] Set up TravisCI
-- [ ] TravisCI badge
+- [x] TravisCI badge
 - [ ] User stores (see below)
 - [ ] Paper prototype (see below)
 - [ ] UML diagram (see below)
@@ -17,7 +17,7 @@ To do:
 - [ ] Implemented 
 
 **Lee**
-- [ ] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Lee).
+- [x] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Lee).
 - [ ] Implemented
 
 **Kanna**
