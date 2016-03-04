@@ -21,7 +21,7 @@ To do:
 - [ ] Implemented
 
 **Kanna**
-- [ ] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Kanna).
+- [x] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Kanna).
 - [ ] Implemented
 
 ## Paper Prototype
