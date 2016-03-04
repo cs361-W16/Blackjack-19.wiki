@@ -4,16 +4,16 @@
 To do:
 - [x] Set up TravisCI
 - [x] TravisCI badge
-- [ ] User stores (see below)
+- [ ] User stories (see below)
 - [ ] Paper prototype (see below)
 - [ ] UML diagram (see below)
 
 **Isaac**
-- [ ] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Isaac).
+- [x] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Isaac).
 - [ ] Implemented 
  
 **Aileen**
-- [ ] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Aileen).
+- [x] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Aileen).
 - [ ] Implemented 
 
 **Lee**
