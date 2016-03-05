@@ -6,7 +6,7 @@ To do:
 - [x] TravisCI badge
 - [x] User stories (see below)
 - [x] Paper prototype (see below)
-- [ ] UML diagram (see below)
+- [x] UML diagram (see below)
 
 **Isaac**
 - [x] Created - located [here](https://github.com/cs361-W16/Blackjack-19/wiki/User-Story-Isaac).
