@@ -30,4 +30,4 @@ Located [here](https://github.com/cs361-W16/Blackjack-19/wiki/Paper-Prototype).
 
 ## UML Diagrams
 
-Located [here](https://github.com).
+Located [here](https://github.com/cs361-W16/Blackjack-19/wiki/UML-Diagrams).
