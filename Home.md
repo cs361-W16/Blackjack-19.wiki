@@ -4,8 +4,8 @@
 To do:
 - [x] Set up TravisCI
 - [x] TravisCI badge
-- [ ] User stories (see below)
-- [ ] Paper prototype (see below)
+- [x] User stories (see below)
+- [x] Paper prototype (see below)
 - [ ] UML diagram (see below)
 
 **Isaac**
@@ -26,7 +26,7 @@ To do:
 
 ## Paper Prototype
 
-Located [here](https://github.com).
+Located [here](https://github.com/cs361-W16/Blackjack-19/wiki/Paper-Prototype).
 
 ## UML Diagrams
 
