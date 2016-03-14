@@ -1,9 +1,10 @@
 ## Card
-As a user, I want to be able to start the game again, because I am going to inevitably lose.
+
+As a user, I want the game to deal initial hands to me and the dealer, so we can compete against each other.
 
 ## Conversation
-I will meet with the client, discuss features the would like to add to the button such as restart, clear the board (with or without cards) and if they would remember old games. Clients often will make last minute changes.
+I will meet with the client and project team to understand how many cards to distribute and further rules for playing the game (when to and when not to deal cards).
 
 
 ## Confirmation
-If the button brings up a new board complete with new cards and no memory of previous cards/score, then we have met the client's goals.
+Play the game, and if the game appropriately deals cards to the user/dealer, then it is working. Or have a button to check the dealing function.
